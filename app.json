@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Anket Yap Kazan",
+    "slug": "anket-yap-kazan",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "version": "6.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/99227a3d-f3b9-4beb-a6f3-ed7ec8c7f18a"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.anketyapkazan.app",
+      "buildNumber": "5",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.anketyapkazan.app",
+      "versionCode": 5
+    },
+    "extra": {
+      "eas": {
+        "projectId": "99227a3d-f3b9-4beb-a6f3-ed7ec8c7f18a"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
